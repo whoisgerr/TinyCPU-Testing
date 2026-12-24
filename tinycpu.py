@@ -20,7 +20,7 @@ class TinyCPU:
 
     def push(self, value):
         # Останавливаемся до того, как стек затрёт программу.
-        if self.sp < self.code_size:
+        if self.sp <= self.code_size:
             raise OverflowError("Переполнение стека")
         self.sp -= 1
         self.memory[self.sp] = value
