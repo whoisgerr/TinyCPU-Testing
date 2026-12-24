@@ -1,0 +1,51 @@
+test_call_return (test_cpu.TestCPU.test_call_return) ... ok
+test_conditional_jump (test_cpu.TestCPU.test_conditional_jump) ... ok
+test_empty_stack (test_cpu.TestCPU.test_empty_stack) ... ok
+test_last_free_slot (test_cpu.TestCPU.test_last_free_slot) ... ok
+test_loop_limit (test_cpu.TestCPU.test_loop_limit) ... ok
+test_memory_and_wrap (test_cpu.TestCPU.test_memory_and_wrap) ... ok
+test_program_size (test_cpu.TestCPU.test_program_size) ... ok
+test_stack_boundary (test_cpu.TestCPU.test_stack_boundary) ... ok
+test_stack_order (test_cpu.TestCPU.test_stack_order) ... ok
+test_step_after_halt (test_cpu.TestCPU.test_step_after_halt) ... ok
+test_unknown_opcode (test_cpu.TestCPU.test_unknown_opcode) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
+exit=0
+test_call_return (test_cpu.TestCPU.test_call_return) ... ok
+test_program_size (test_cpu.TestCPU.test_program_size) ... ok
+test_unknown_opcode (test_cpu.TestCPU.test_unknown_opcode) ... ok
+test_conditional_jump (test_cpu.TestCPU.test_conditional_jump) ... ok
+test_stack_boundary (test_cpu.TestCPU.test_stack_boundary) ... ok
+test_memory_and_wrap (test_cpu.TestCPU.test_memory_and_wrap) ... ok
+test_stack_order (test_cpu.TestCPU.test_stack_order) ... ok
+test_loop_limit (test_cpu.TestCPU.test_loop_limit) ... ok
+test_last_free_slot (test_cpu.TestCPU.test_last_free_slot) ... ok
+test_empty_stack (test_cpu.TestCPU.test_empty_stack) ... ok
+test_step_after_halt (test_cpu.TestCPU.test_step_after_halt) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
+shuffle_exit=0
+test_call_return (test_cpu.TestCPU.test_call_return) ... ok
+test_conditional_jump (test_cpu.TestCPU.test_conditional_jump) ... ok
+test_empty_stack (test_cpu.TestCPU.test_empty_stack) ... ok
+test_last_free_slot (test_cpu.TestCPU.test_last_free_slot) ... ok
+test_loop_limit (test_cpu.TestCPU.test_loop_limit) ... ok
+test_memory_and_wrap (test_cpu.TestCPU.test_memory_and_wrap) ... ok
+test_program_size (test_cpu.TestCPU.test_program_size) ... ok
+test_stack_boundary (test_cpu.TestCPU.test_stack_boundary) ... ok
+test_stack_order (test_cpu.TestCPU.test_stack_order) ... ok
+test_step_after_halt (test_cpu.TestCPU.test_step_after_halt) ... ok
+test_unknown_opcode (test_cpu.TestCPU.test_unknown_opcode) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
+clean_exit=0
